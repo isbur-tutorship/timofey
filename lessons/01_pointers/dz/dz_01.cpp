@@ -1,0 +1,21 @@
+#include <iostream>
+using namespace std;
+
+
+int main() { 
+  int n=3;
+  int A [n];
+  int B [n];
+  int* ptrA=A;
+  int* ptrB=B;
+  for(int i=0;i<n;i++){
+    cin >> A[i];
+  }
+  for(int i=0;i<n;i++){
+    *(ptrB+i)=*(ptrA+i);
+  }
+
+  for(int i=0; i< n;i++){
+    cout << B[i] << endl;
+  }
+}
